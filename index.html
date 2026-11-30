@@ -1,0 +1,2053 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="raw-indigo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DENIMCORE 10K — Catalog DNM-10000 | Dedicated Denim &amp; Jeans Atelier</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* 1) Raw Indigo: deep denim blue, crisp white, copper-rivet orange accents */
+      --bg-primary: #0b162c;
+      --bg-secondary: #122240;
+      --bg-card: #101e38;
+      --bg-elevated: #182b4d;
+      --text-primary: #ffffff;
+      --text-secondary: #c5d3eb;
+      --text-muted: #889ec4;
+      --accent: #e06d2b;
+      --accent-hover: #f07d3a;
+      --accent-soft: rgba(224, 109, 43, 0.16);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(255, 255, 255, 0.13);
+      --shadow-soft: 0 16px 38px -12px rgba(4, 10, 24, 0.65);
+      --shadow-card: 0 6px 20px -8px rgba(4, 10, 24, 0.45);
+      --glass-bg: rgba(11, 22, 44, 0.86);
+    }
+
+    html[data-theme="vintage-washed"] {
+      /* 2) Vintage Washed: faded stone-wash blue, soft cream, slate accents */
+      --bg-primary: #f6f2e9;
+      --bg-secondary: #e5ecf2;
+      --bg-card: #fcfaf5;
+      --bg-elevated: #edf2f7;
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --accent: #4f6d8a;
+      --accent-hover: #3b556e;
+      --accent-soft: rgba(79, 109, 138, 0.14);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(30, 41, 59, 0.13);
+      --shadow-soft: 0 14px 32px -12px rgba(30, 41, 59, 0.12);
+      --shadow-card: 0 5px 18px -6px rgba(30, 41, 59, 0.07);
+      --glass-bg: rgba(246, 242, 233, 0.88);
+    }
+
+    html[data-theme="obsidian-selvedge"] {
+      /* 3) Obsidian Selvedge: pitch black, charcoal grey, silver-stitch accents */
+      --bg-primary: #070708;
+      --bg-secondary: #141518;
+      --bg-card: #111215;
+      --bg-elevated: #1c1d22;
+      --text-primary: #f4f4f6;
+      --text-secondary: #b7bac4;
+      --text-muted: #7c808c;
+      --accent: #cfd4e0;
+      --accent-hover: #e5e9f2;
+      --accent-soft: rgba(207, 212, 224, 0.15);
+      --accent-contrast: #090a0c;
+      --border-color: rgba(244, 244, 246, 0.12);
+      --shadow-soft: 0 18px 40px -12px rgba(0, 0, 0, 0.8);
+      --shadow-card: 0 6px 22px -8px rgba(0, 0, 0, 0.65);
+      --glass-bg: rgba(7, 7, 8, 0.88);
+    }
+
+    html[data-theme="sandstone-khaki"] {
+      /* 4) Sandstone Khaki: warm ecru, desert beige, espresso brown text */
+      --bg-primary: #f4ece0;
+      --bg-secondary: #e7d8c3;
+      --bg-card: #fbf6ee;
+      --bg-elevated: #ede0cc;
+      --text-primary: #331c10;
+      --text-secondary: #5c3723;
+      --text-muted: #87583e;
+      --accent: #8c4a27;
+      --accent-hover: #6e371a;
+      --accent-soft: rgba(140, 74, 39, 0.14);
+      --accent-contrast: #ffffff;
+      --border-color: rgba(51, 28, 16, 0.14);
+      --shadow-soft: 0 14px 32px -12px rgba(51, 28, 16, 0.13);
+      --shadow-card: 0 5px 18px -6px rgba(51, 28, 16, 0.08);
+      --glass-bg: rgba(244, 236, 224, 0.88);
+    }
+
+    html[data-theme="cyber-acid-wash"] {
+      /* 5) Cyber Acid-Wash: dark slate, electric cyan, neon lime accents */
+      --bg-primary: #08121a;
+      --bg-secondary: #0f202e;
+      --bg-card: #0c1924;
+      --bg-elevated: #142a3b;
+      --text-primary: #ecfeff;
+      --text-secondary: #a5f3fc;
+      --text-muted: #67b7c9;
+      --accent: #a3e635;
+      --accent-hover: #bef264;
+      --accent-soft: rgba(34, 211, 238, 0.16);
+      --accent-contrast: #061016;
+      --border-color: rgba(34, 211, 238, 0.22);
+      --shadow-soft: 0 16px 38px -12px rgba(0, 20, 30, 0.8);
+      --shadow-card: 0 6px 22px -8px rgba(0, 20, 30, 0.65);
+      --glass-bg: rgba(8, 18, 26, 0.88);
+    }
+
+    * {
+      box-sizing: border-box;
+      transition: background-color 0.24s ease, color 0.2s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-display-denim {
+      font-family: 'Syne', sans-serif;
+    }
+
+    .font-mono-sku {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .denim-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .denim-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+    }
+
+    .denim-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .denim-elevated {
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-color);
+    }
+
+    .denim-accent-btn {
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .denim-accent-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .beat-bar {
+      animation: beatBounce 0.72s ease-in-out infinite;
+    }
+    .beat-bar:nth-child(2) { animation-delay: 0.14s; }
+    .beat-bar:nth-child(3) { animation-delay: 0.28s; }
+    .beat-bar:nth-child(4) { animation-delay: 0.42s; }
+
+    @keyframes beatBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 16px; }
+    }
+
+    .beat-muted .beat-bar {
+      animation: none;
+      height: 4px;
+      opacity: 0.4;
+    }
+
+    @keyframes reelDrift {
+      0% { transform: scale(1.02) translate3d(0, 0, 0); }
+      50% { transform: scale(1.09) translate3d(-1.5%, -1%, 0); }
+      100% { transform: scale(1.02) translate3d(0, 0, 0); }
+    }
+
+    .reel-motion-active {
+      animation: reelDrift 7s ease-in-out infinite;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #receipt-print-zone, #receipt-print-zone * {
+        visibility: visible;
+      }
+      #receipt-print-zone {
+        position: fixed;
+        inset: 0;
+        background: #ffffff !important;
+        color: #111111 !important;
+        padding: 24px !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP UTILITY & CATALOG BAR -->
+  <div style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color);" class="text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium" style="color: var(--text-secondary);">
+        <span class="inline-block w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+        <span>CATALOG <strong class="font-mono-sku">DNM-10000</strong> • 10,000 Jeans Models (200 Pages × 50) • Promos: <strong style="color: var(--accent);">SELVEDGE15</strong>, <strong style="color: var(--accent);">DENIM10</strong></span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="open-pexels-settings-btn" type="button" class="inline-flex items-center gap-1 font-semibold hover:underline cursor-pointer" style="color: var(--text-secondary);">
+          <span id="pexels-key-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span>Pexels Media API</span>
+        </button>
+        <button id="open-repo-blueprint-btn" type="button" class="inline-flex items-center gap-1 font-semibold hover:underline cursor-pointer" style="color: var(--accent);">
+          <span>Repo &amp; Seed Blueprint</span>
+        </button>
+        <button id="open-orders-btn" type="button" class="inline-flex items-center gap-1 font-semibold hover:underline cursor-pointer" style="color: var(--text-primary);">
+          <span>Receipts (<span id="order-count-label">0</span>)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR WITH INLINE SVG LOGO & 5-THEME SWITCHER -->
+  <header class="sticky top-0 z-40 denim-glass" style="border-bottom: 1px solid var(--border-color);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Custom Inline SVG Logo: Denim Stitch + Rivet Geometry + Bold Typography -->
+      <a href="#top" id="logo-home-btn" class="flex items-center gap-3 focus:outline-none">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DENIMCORE 10K Logo">
+          <rect x="3" y="3" width="58" height="58" rx="14" stroke="currentColor" stroke-width="1.6" style="color: var(--accent);" fill="currentColor" fill-opacity="0.08" />
+          <!-- Geometric denim yoke & twin-needle stitching -->
+          <path d="M12 22L32 29L52 22" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3.5 2.5" style="color: var(--accent);" />
+          <path d="M18 14V50M46 14V50" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2.5" style="color: var(--text-secondary); opacity: 0.75;" />
+          <!-- Copper/Accent Rivets -->
+          <circle cx="18" cy="24" r="3.4" fill="currentColor" style="color: var(--accent);" />
+          <circle cx="46" cy="24" r="3.4" fill="currentColor" style="color: var(--accent);" />
+          <circle cx="32" cy="39" r="3" fill="currentColor" style="color: var(--text-primary);" />
+        </svg>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display-denim text-xl sm:text-2xl font-extrabold tracking-wider leading-none">DENIMCORE</span>
+            <span class="font-mono-sku text-[10px] font-bold px-2 py-0.5 rounded-full" style="background-color: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent);">DNM-10000</span>
+          </div>
+          <div class="text-[10px] tracking-[0.2em] uppercase mt-0.5 font-semibold" style="color: var(--text-muted);">Exclusive Denim &amp; Jeans Archive</div>
+        </div>
+      </a>
+
+      <!-- Persistent 5-Theme Toggle Switcher -->
+      <div class="flex items-center gap-1 p-1 rounded-full denim-elevated overflow-x-auto max-w-full no-scrollbar" role="group" aria-label="5-Theme Switcher">
+        <button type="button" data-theme-select="raw-indigo" class="px-2.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: #e06d2b; box-shadow: 0 0 0 2px #0b162c;"></span>
+          <span>Raw Indigo</span>
+        </button>
+        <button type="button" data-theme-select="vintage-washed" class="px-2.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: #4f6d8a; box-shadow: 0 0 0 2px #e5ecf2;"></span>
+          <span>Vintage Washed</span>
+        </button>
+        <button type="button" data-theme-select="obsidian-selvedge" class="px-2.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: #cfd4e0; box-shadow: 0 0 0 2px #141518;"></span>
+          <span>Obsidian Selvedge</span>
+        </button>
+        <button type="button" data-theme-select="sandstone-khaki" class="px-2.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: #8c4a27; box-shadow: 0 0 0 2px #e7d8c3;"></span>
+          <span>Sandstone Khaki</span>
+        </button>
+        <button type="button" data-theme-select="cyber-acid-wash" class="px-2.5 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 cursor-pointer whitespace-nowrap">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: #a3e635; box-shadow: 0 0 0 2px #0f202e;"></span>
+          <span>Cyber Acid-Wash</span>
+        </button>
+      </div>
+
+      <!-- Shopping Bag Trigger -->
+      <button id="open-bag-btn" type="button" class="flex items-center gap-2.5 px-4 py-2.5 rounded-full text-sm font-bold denim-accent-btn cursor-pointer shadow-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+        <span>Bag</span>
+        <span id="bag-count-badge" class="font-mono-sku inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full text-xs font-extrabold" style="background-color: var(--bg-primary); color: var(--text-primary);">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="top" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 70%); border-bottom: 1px solid var(--border-color);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-14 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono-sku font-bold" style="background-color: var(--accent-soft); color: var(--accent);">
+          <span>DNM-00001 → DNM-10000 • 200 PAGES × 50 MODELS</span>
+        </div>
+        <h1 class="font-display-denim text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.04]">
+          Ten Thousand Cuts of <span style="color: var(--accent);">Authentic Denim.</span>
+        </h1>
+        <p class="text-sm sm:text-base max-w-2xl leading-relaxed" style="color: var(--text-secondary);">
+          Built exclusively for jeans enthusiasts across Men's, Women's, and Unisex cuts. Filter 10,000 indexed models by waist (28–42), inseam (30–34), wash color, and stretch level, inspect 5 zoomable angles, and vibe to our runway beat engine.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#catalog-area" class="px-6 py-3 rounded-full text-sm font-bold denim-accent-btn inline-flex items-center gap-2">
+            <span>Explore DNM-10000 Catalog</span>
+            <span>↓</span>
+          </a>
+          <button id="inspect-featured-btn" type="button" class="px-5 py-3 rounded-full text-sm font-bold denim-elevated cursor-pointer">
+            Inspect DNM-00001 Studio
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+        <div class="denim-card rounded-2xl overflow-hidden cursor-pointer group" onclick="openJeansDetail(1)">
+          <div class="aspect-[4/5] relative overflow-hidden" style="background-color: var(--bg-elevated);">
+            <img id="hero-denim-1" src="https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?auto=compress&cs=tinysrgb&w=800" alt="DENIMCORE DNM-00001" class="w-full h-full object-cover group-hover:scale-105 duration-500" />
+            <span class="font-mono-sku absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded-md text-[11px] font-bold denim-glass">DNM-00001</span>
+          </div>
+        </div>
+        <div class="denim-card rounded-2xl overflow-hidden cursor-pointer group mt-6" onclick="openJeansDetail(4200)">
+          <div class="aspect-[4/5] relative overflow-hidden" style="background-color: var(--bg-elevated);">
+            <img id="hero-denim-2" src="https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=800" alt="DENIMCORE DNM-04200" class="w-full h-full object-cover group-hover:scale-105 duration-500" />
+            <span class="font-mono-sku absolute bottom-2.5 left-2.5 px-2.5 py-1 rounded-md text-[11px] font-bold denim-glass">DNM-04200</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 CLICKABLE DENIM CATEGORIES -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-8 pb-3">
+    <div class="flex items-center justify-between mb-3.5">
+      <h2 class="font-display-denim text-2xl sm:text-3xl font-bold">6 Denim Silhouettes</h2>
+      <button id="clear-cat-filter-btn" type="button" class="hidden text-xs font-bold px-3 py-1.5 rounded-full denim-elevated cursor-pointer">Show All 6 Categories</button>
+    </div>
+    <div id="denim-category-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+      <!-- Populated dynamically -->
+    </div>
+  </section>
+
+  <!-- SEARCH, MULTI-FACET FILTERS & 50-PER-PAGE CATALOG -->
+  <main id="catalog-area" class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex-1 w-full">
+    <div class="denim-card rounded-2xl p-4 sm:p-5 mb-6 space-y-4">
+      <!-- Search + Jump to Page + Sort + Reset -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+        <div class="relative flex-1">
+          <input id="jeans-search-input" type="text" placeholder="Search Model ID (e.g. DNM-00042 or 00042), fit, wash, or keyword..." class="w-full pl-4 pr-9 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          <button id="clear-jeans-search" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold cursor-pointer" style="color: var(--text-muted);">✕</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <select id="jeans-sort-select" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="id-asc">Catalog ID (DNM-00001 → DNM-10000)</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="weight-desc">Heaviest Denim (oz)</option>
+          </select>
+
+          <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl denim-elevated text-xs">
+            <span style="color: var(--text-muted);">Page</span>
+            <input id="jump-page-input" type="number" min="1" max="200" value="1" class="font-mono-sku w-14 px-2 py-1 rounded-md text-center font-bold outline-none" style="background-color: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-primary);" />
+            <span id="jump-page-max" class="font-mono-sku" style="color: var(--text-muted);">/ 200</span>
+            <button id="jump-page-go-btn" type="button" class="px-2.5 py-1 rounded-md font-bold denim-accent-btn cursor-pointer">Go</button>
+          </div>
+
+          <button id="reset-jeans-filters-btn" type="button" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold denim-elevated cursor-pointer">Reset</button>
+        </div>
+      </div>
+
+      <!-- Faceted Filters: Gender, Waist (28-42), Inseam (30-34), Wash Color, Stretch Level -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 pt-1">
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color: var(--text-muted);">Collection</label>
+          <select id="filter-gender" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All (Men, Women, Unisex)</option>
+            <option value="Men">Men's</option>
+            <option value="Women">Women's</option>
+            <option value="Unisex">Unisex</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color: var(--text-muted);">Waist (28–42)</label>
+          <select id="filter-waist" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Waists (28–42)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color: var(--text-muted);">Inseam (30–34)</label>
+          <select id="filter-inseam" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Inseams (30–34)</option>
+            <option value="30">30" Inseam</option>
+            <option value="31">31" Inseam</option>
+            <option value="32">32" Inseam</option>
+            <option value="33">33" Inseam</option>
+            <option value="34">34" Inseam</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color: var(--text-muted);">Wash Color</label>
+          <select id="filter-wash" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Washes</option>
+            <option value="Raw Indigo">Raw Indigo</option>
+            <option value="Vintage Stone">Vintage Stone</option>
+            <option value="Pitch Obsidian">Pitch Obsidian</option>
+            <option value="Acid Wash">Acid Wash</option>
+            <option value="Sandstone Ecru">Sandstone Ecru</option>
+            <option value="Midnight Rinse">Midnight Rinse</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1" style="color: var(--text-muted);">Stretch Level</label>
+          <select id="filter-stretch" class="w-full px-3 py-2 rounded-xl text-sm outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+            <option value="ALL">All Stretch Levels</option>
+            <option value="Rigid (0% Stretch)">Rigid (0% Stretch)</option>
+            <option value="Comfort Stretch (1–2%)">Comfort Stretch (1–2%)</option>
+            <option value="High Recovery (3–4%)">High Recovery (3–4%)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary & Top Pagination -->
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <div class="text-sm" style="color: var(--text-secondary);">
+        Showing <strong id="catalog-showing-span" class="font-mono-sku" style="color: var(--text-primary);">1–50</strong> of <strong id="catalog-total-span" class="font-mono-sku" style="color: var(--text-primary);">10,000</strong> jeans models (50 per page)
+      </div>
+      <div id="pagination-top-bar" class="flex items-center gap-1 flex-wrap"></div>
+    </div>
+
+    <!-- 50-Item Jeans Grid -->
+    <div id="jeans-product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+      <!-- Populated dynamically -->
+    </div>
+
+    <!-- Bottom Pagination -->
+    <div id="pagination-bottom-bar" class="mt-8 pt-6 flex flex-wrap items-center justify-between gap-4" style="border-top: 1px solid var(--border-color);">
+      <!-- Populated dynamically -->
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);" class="mt-12 py-7">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs" style="color: var(--text-secondary);">
+      <div class="flex items-center gap-2">
+        <span class="font-display-denim text-base font-extrabold tracking-wider" style="color: var(--text-primary);">DENIMCORE 10K</span>
+        <span>•</span>
+        <span class="font-mono-sku">Catalog DNM-00001 – DNM-10000</span>
+      </div>
+      <div>Dedicated Jeans E-Commerce Architecture • Interactive Demo</div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- PRODUCT DETAIL MODAL (5 ZOOMABLE ANGLES, MOTION REEL + BEAT, SPECS)  -->
+  <!-- ===================================================================== -->
+  <div id="jeans-detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/75 backdrop-blur-sm overflow-y-auto">
+    <div class="denim-card rounded-3xl w-full max-w-5xl max-h-[92vh] overflow-y-auto relative my-auto">
+      <button id="close-jeans-modal-btn" type="button" aria-label="Close modal" class="sticky top-4 float-right mr-4 mt-4 z-20 w-10 h-10 rounded-full flex items-center justify-center denim-elevated font-bold cursor-pointer shadow">✕</button>
+      <div id="jeans-modal-body" class="p-5 sm:p-8 grid lg:grid-cols-12 gap-7">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OUT SHOPPING BAG DRAWER                                         -->
+  <!-- ===================================================================== -->
+  <div id="bag-backdrop" class="fixed inset-0 z-50 hidden bg-black/65">
+    <aside id="bag-drawer" class="fixed right-0 top-0 bottom-0 w-full max-w-md flex flex-col shadow-2xl translate-x-full transition-transform duration-300" style="background-color: var(--bg-primary); border-left: 1px solid var(--border-color);">
+      <div class="p-5 flex items-center justify-between" style="border-bottom: 1px solid var(--border-color);">
+        <div>
+          <h3 class="font-display-denim text-xl font-extrabold">DENIMCORE BAG</h3>
+          <p class="text-xs font-mono-sku" style="color: var(--text-muted);">Catalog DNM-10000 • Free shipping $150+</p>
+        </div>
+        <button id="close-bag-btn" type="button" class="w-9 h-9 rounded-full denim-elevated font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div id="bag-items-list" class="flex-1 overflow-y-auto p-5 space-y-3">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="p-5 space-y-4" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Promo Code (SELVEDGE15 or DENIM10)</label>
+          <div class="flex gap-2">
+            <input id="bag-promo-input" type="text" placeholder="SELVEDGE15" class="flex-1 px-3.5 py-2 rounded-xl text-sm font-mono-sku uppercase outline-none" style="background-color: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-primary);" />
+            <button id="bag-apply-promo-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold denim-elevated cursor-pointer">Apply</button>
+          </div>
+          <p id="bag-promo-feedback" class="text-xs mt-1.5 font-semibold" style="color: var(--accent);"></p>
+        </div>
+
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between" style="color: var(--text-secondary);">
+            <span>Subtotal</span>
+            <span id="bag-subtotal-val" class="font-mono-sku">$0.00</span>
+          </div>
+          <div class="flex justify-between" style="color: var(--accent);">
+            <span>Promo Discount</span>
+            <span id="bag-discount-val" class="font-mono-sku">-$0.00</span>
+          </div>
+          <div class="flex justify-between" style="color: var(--text-secondary);">
+            <span>Shipping</span>
+            <span id="bag-shipping-val" class="font-mono-sku">$0.00</span>
+          </div>
+          <div class="flex justify-between text-base font-extrabold pt-2" style="border-top: 1px solid var(--border-color);">
+            <span>Total</span>
+            <span id="bag-total-val" class="font-mono-sku">$0.00</span>
+          </div>
+        </div>
+
+        <button id="bag-checkout-btn" type="button" class="w-full py-3.5 rounded-xl text-sm font-extrabold denim-accent-btn cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed">
+          Card Checkout (Visa / MC / Amex)
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CARD CHECKOUT MODAL (VISA / MASTERCARD / AMEX SIMULATION)             -->
+  <!-- ===================================================================== -->
+  <div id="card-checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm overflow-y-auto">
+    <div class="denim-card rounded-3xl w-full max-w-lg p-6 sm:p-7 relative my-auto">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <span class="font-mono-sku text-[10px] font-bold uppercase px-2.5 py-1 rounded-full" style="background-color: var(--accent-soft); color: var(--accent);">Simulated Test Card Checkout</span>
+          <h3 class="font-display-denim text-2xl font-extrabold mt-1.5">Pay for Your Jeans</h3>
+        </div>
+        <button id="close-card-checkout-btn" type="button" class="w-9 h-9 rounded-full denim-elevated font-bold cursor-pointer">✕</button>
+      </div>
+
+      <!-- Test Card Quick-Fill -->
+      <div class="p-3 rounded-2xl mb-4 denim-elevated">
+        <div class="text-[11px] font-bold uppercase tracking-wider mb-2" style="color: var(--text-muted);">Quick Test Card Presets</div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-preset-card="visa" class="px-3 py-1.5 rounded-lg text-xs font-mono-sku font-bold denim-card cursor-pointer">Visa •••• 4242</button>
+          <button type="button" data-preset-card="mc" class="px-3 py-1.5 rounded-lg text-xs font-mono-sku font-bold denim-card cursor-pointer">Mastercard •••• 5555</button>
+          <button type="button" data-preset-card="amex" class="px-3 py-1.5 rounded-lg text-xs font-mono-sku font-bold denim-card cursor-pointer">Amex •••• 0005</button>
+        </div>
+      </div>
+
+      <form id="card-payment-form" class="space-y-3.5">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Full Name</label>
+            <input id="pay-name" type="text" required placeholder="Devon Mercer" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">Receipt Email</label>
+            <input id="pay-email" type="email" required placeholder="devon@denimcore10k.example" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Shipping Address</label>
+          <input id="pay-address" type="text" required placeholder="118 Mercer St, Loft 3A" class="w-full px-3.5 py-2.5 rounded-xl text-sm outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label class="text-xs font-semibold">Card Number</label>
+            <span id="pay-card-brand" class="font-mono-sku text-xs font-extrabold" style="color: var(--accent);">CARD</span>
+          </div>
+          <input id="pay-card-num" type="text" required maxlength="19" placeholder="4242 4242 4242 4242" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono-sku outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Expiry (MM/YY)</label>
+            <input id="pay-exp" type="text" required maxlength="5" placeholder="11/29" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono-sku outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">CVC</label>
+            <input id="pay-cvc" type="text" required maxlength="4" placeholder="424" class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono-sku outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+          </div>
+        </div>
+
+        <p id="pay-error-box" class="hidden text-xs font-bold text-rose-400"></p>
+
+        <div class="pt-2 flex items-center justify-between text-sm font-extrabold">
+          <span>Total Charge</span>
+          <span id="pay-total-due" class="font-mono-sku text-lg" style="color: var(--accent);">$0.00</span>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl text-sm font-extrabold denim-accent-btn cursor-pointer shadow-md">
+          Authorize Card &amp; Issue Receipt
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DIGITAL RECEIPT & ORDER HISTORY MODAL                                 -->
+  <!-- ===================================================================== -->
+  <div id="receipts-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm overflow-y-auto">
+    <div class="denim-card rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-7 relative my-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-display-denim text-2xl font-extrabold">Digital Receipts</h3>
+        <button id="close-receipts-modal" type="button" class="w-9 h-9 rounded-full denim-elevated font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div id="receipt-print-zone" class="space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="mt-5 flex flex-wrap justify-end gap-2.5">
+        <button id="print-receipts-btn" type="button" class="px-4 py-2.5 rounded-xl text-xs font-bold denim-elevated cursor-pointer">Print / Save PDF</button>
+        <button id="close-receipts-done-btn" type="button" class="px-5 py-2.5 rounded-xl text-xs font-bold denim-accent-btn cursor-pointer">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- PEXELS MEDIA API KEY SETTINGS MODAL                                   -->
+  <!-- ===================================================================== -->
+  <div id="pexels-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="denim-card rounded-3xl w-full max-w-md p-6 relative space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display-denim text-xl font-extrabold">Pexels API Key (Optional)</h3>
+        <button id="close-pexels-modal" type="button" class="w-8 h-8 rounded-full denim-elevated font-bold cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs leading-relaxed" style="color: var(--text-secondary);">
+        DENIMCORE 10K works out-of-the-box with curated denim photography and motion showcases. Add a Pexels API key below to fetch live denim street-style photos &amp; videos when opening product detail views.
+      </p>
+      <div>
+        <label class="block text-xs font-semibold mb-1">Pexels Bearer Token</label>
+        <input id="pexels-key-input" type="password" placeholder="Paste your Pexels API key..." class="w-full px-3.5 py-2.5 rounded-xl text-sm font-mono-sku outline-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);" />
+      </div>
+      <div class="flex justify-end gap-2 pt-1">
+        <button id="clear-pexels-key-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold denim-elevated cursor-pointer">Clear Key</button>
+        <button id="save-pexels-key-btn" type="button" class="px-5 py-2 rounded-xl text-xs font-bold denim-accent-btn cursor-pointer">Save Key</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- REPO & SEED BLUEPRINT MODAL (NEXT.JS + PRISMA + 10K SEED + GIT)      -->
+  <!-- ===================================================================== -->
+  <div id="repo-blueprint-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm overflow-y-auto">
+    <div class="denim-card rounded-3xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-6 sm:p-7 relative my-auto space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="font-mono-sku text-[10px] font-bold uppercase px-2.5 py-1 rounded-full" style="background-color: var(--accent-soft); color: var(--accent);">Full-Stack Blueprint • DNM-10000</span>
+          <h3 class="font-display-denim text-2xl font-extrabold mt-1">Next.js + Prisma Seed &amp; Git Push Guide</h3>
+        </div>
+        <button id="close-repo-blueprint-btn" type="button" class="w-9 h-9 rounded-full denim-elevated font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="flex gap-1.5 p-1 rounded-xl denim-elevated">
+        <button type="button" data-bp-tab="env" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer denim-accent-btn">.env.example</button>
+        <button type="button" data-bp-tab="prisma" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer">prisma/schema.prisma</button>
+        <button type="button" data-bp-tab="seed" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer">prisma/seed.ts (10k)</button>
+        <button type="button" data-bp-tab="git" class="flex-1 py-2 rounded-lg text-xs font-bold cursor-pointer">Git Push Commands</button>
+      </div>
+
+      <div class="relative">
+        <button id="copy-blueprint-btn" type="button" class="absolute top-3 right-3 px-3 py-1.5 rounded-lg text-xs font-bold denim-accent-btn cursor-pointer z-10">Copy Snippet</button>
+        <pre id="blueprint-code-pre" class="font-mono-sku text-xs p-4 rounded-2xl overflow-x-auto leading-relaxed" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =======================================================================
+    // 1. DENIM TAXONOMY, SIZES (WAIST 28-42, INSEAM 30-34) & MEDIA
+    // =======================================================================
+    const DENIM_CATEGORIES = [
+      {
+        id: 'Slim & Skinny Fit',
+        short: 'Slim & Skinny',
+        desc: 'Stretch denim, tapered ankle, sleek everyday cuts',
+        cuts: ['Ultra-Taper Skinny', 'Modern Slim Jean', 'Clean Ankle Slim', 'Contoured Skinny']
+      },
+      {
+        id: 'Relaxed, Loose & Baggy',
+        short: 'Relaxed & Baggy',
+        desc: '90s wide-leg, skater fit, oversized streetwear denim',
+        cuts: ['90s Wide-Leg Jeans', 'Skate Baggy Denim', 'Relaxed Street Cut', 'Loose Barrel Jean']
+      },
+      {
+        id: 'Straight & Bootcut',
+        short: 'Straight & Bootcut',
+        desc: 'Classic 5-pocket straight leg, subtle flare, heritage cuts',
+        cuts: ['Heritage Straight 501-Style', 'Subtle Bootcut Denim', 'Mid-Rise Straight Leg', 'Classic Flare Cut']
+      },
+      {
+        id: 'Cargo & Utility Jeans',
+        short: 'Cargo & Utility',
+        desc: 'Multi-pocket carpenter jeans, heavy-duty workwear denim, tactical straps',
+        cuts: ['Multi-Pocket Cargo Jean', 'Carpenter Hammer-Loop Jean', 'Tactical Strap Denim', 'Atelier Utility Pant']
+      },
+      {
+        id: 'Ripped, Distressed & Acid-Wash',
+        short: 'Ripped & Acid-Wash',
+        desc: 'Knee-slit grunge, vintage faded washes, patchwork & embroidered denim',
+        cuts: ['Slashed Knee Grunge Jean', 'Retro Acid-Wash Denim', 'Patchwork Artisanal Jean', 'Whiskered Distressed Cut']
+      },
+      {
+        id: 'Selvedge & Raw Denim',
+        short: 'Selvedge & Raw',
+        desc: 'Heavyweight 14oz–18oz Japanese-style selvedge, unwashed rigid denim',
+        cuts: ['16oz Red-Line Selvedge', 'Unwashed Loomstate Raw', '18oz Heavyweight Selvedge', '14oz Indigo Selvedge']
+      }
+    ];
+
+    const WAIST_SIZES = Array.from({ length: 15 }, (_, idx) => 28 + idx); // 28 to 42
+    const INSEAM_SIZES = [30, 31, 32, 33, 34]; // 30 to 34
+    const WASH_COLORS = ['Raw Indigo', 'Vintage Stone', 'Pitch Obsidian', 'Acid Wash', 'Sandstone Ecru', 'Midnight Rinse'];
+    const STRETCH_LEVELS = ['Rigid (0% Stretch)', 'Comfort Stretch (1–2%)', 'High Recovery (3–4%)'];
+    const GENDERS = ['Men', 'Women', 'Unisex'];
+
+    const MODEL_PREFIXES = [
+      'Kuro', 'Boro', 'Vanguard', 'Maverick', 'Cobalt', 'Drift', 'Monolith',
+      'Harbor', 'Rivet', 'Sable', 'Apex', 'Solstice', 'Tectonic', 'Canyon',
+      'Vesper', 'Kinetix', 'Alder', 'Nordic', 'Cobalt', 'Onyx'
+    ];
+
+    const CURATED_DENIM_PHOTOS = [
+      'https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/1082529/pexels-photo-1082529.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/52518/jeans-pants-blue-shop-52518.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/1342609/pexels-photo-1342609.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/7679720/pexels-photo-7679720.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/1124468/pexels-photo-1124468.jpeg?auto=compress&cs=tinysrgb&w=800',
+      'https://images.pexels.com/photos/2343661/pexels-photo-2343661.jpeg?auto=compress&cs=tinysrgb&w=800'
+    ];
+
+    function makeDenimFallbackSvg(code, angleLabel, seed) {
+      const schemes = [
+        ['#0f1f3d', '#e06d2b', '#ffffff'],
+        ['#2c3e50', '#90a4ae', '#f8fafc'],
+        ['#111215', '#cfd4e0', '#f4f4f6'],
+        ['#3a2214', '#c97a4b', '#fbf5eb'],
+        ['#091b26', '#a3e635', '#ecfeff']
+      ];
+      const [bg, accent, fg] = schemes[seed % schemes.length];
+      const safeTitle = String(`${code} • ${angleLabel}`).replace(/[<>&"]/g, '').slice(0, 32);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750">
+        <rect width="600" height="750" fill="${bg}"/>
+        <path d="M150 90 L450 90 L475 660 L325 660 L300 320 L275 660 L125 660 Z" fill="${accent}" fill-opacity="0.14" stroke="${accent}" stroke-width="3"/>
+        <path d="M154 175 L300 225 L446 175" fill="none" stroke="${accent}" stroke-width="3" stroke-dasharray="10 8"/>
+        <circle cx="178" cy="182" r="9" fill="${accent}"/>
+        <circle cx="422" cy="182" r="9" fill="${accent}"/>
+        <text x="300" y="696" text-anchor="middle" fill="${fg}" font-family="monospace" font-size="18">${safeTitle}</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    function bindImgFallback(el, fallbackUrl) {
+      if (!el) return;
+      el.addEventListener('error', function handler() {
+        el.removeEventListener('error', handler);
+        el.src = fallbackUrl;
+      });
+    }
+
+    // =======================================================================
+    // 2. DETERMINISTIC 10,000-JEANS GENERATOR (DNM-00001 TO DNM-10000)
+    // =======================================================================
+    const TOTAL_JEANS = 10000;
+    const PAGE_SIZE = 50; // 10,000 / 50 = 200 pages
+
+    function generateJeansModel(zeroIndex) {
+      const num = zeroIndex + 1;
+      const modelId = 'DNM-' + String(num).padStart(5, '0');
+      const catObj = DENIM_CATEGORIES[zeroIndex % DENIM_CATEGORIES.length];
+      const cutName = catObj.cuts[Math.floor(zeroIndex / DENIM_CATEGORIES.length) % catObj.cuts.length];
+      const prefix = MODEL_PREFIXES[(num * 11 + Math.floor(num / 17)) % MODEL_PREFIXES.length];
+      const name = `${prefix} ${cutName} #${((num * 29) % 899) + 101}`;
+
+      const gender = GENDERS[(num * 3) % GENDERS.length];
+      const waist = WAIST_SIZES[(num * 7 + Math.floor(num / 5)) % WAIST_SIZES.length];
+      const inseam = INSEAM_SIZES[(num * 5 + Math.floor(num / 9)) % INSEAM_SIZES.length];
+      const wash = WASH_COLORS[(num * 4 + Math.floor(num / 13)) % WASH_COLORS.length];
+
+      // Selvedge leans rigid; slim/skinny leans stretch
+      let stretch;
+      if (catObj.id === 'Selvedge & Raw Denim') {
+        stretch = num % 5 === 0 ? 'Comfort Stretch (1–2%)' : 'Rigid (0% Stretch)';
+      } else if (catObj.id === 'Slim & Skinny Fit') {
+        stretch = num % 3 === 0 ? 'Comfort Stretch (1–2%)' : 'High Recovery (3–4%)';
+      } else {
+        stretch = STRETCH_LEVELS[num % STRETCH_LEVELS.length];
+      }
+
+      const weightOz = catObj.id === 'Selvedge & Raw Denim'
+        ? 14 + (num % 5) // 14oz - 18oz
+        : catObj.id === 'Cargo & Utility Jeans'
+          ? 12 + (num % 4) // 12oz - 15oz
+          : 10 + (num % 5); // 10oz - 14oz
+
+      const blend = stretch.startsWith('Rigid')
+        ? '100% Ring-Spun Cotton'
+        : stretch.startsWith('Comfort')
+          ? '98.5% Cotton / 1.5% Elastane'
+          : '96.5% Cotton / 3.5% Elastane';
+
+      const basePrice = catObj.id === 'Selvedge & Raw Denim'
+        ? 135 + ((num * 13) % 110)
+        : catObj.id === 'Cargo & Utility Jeans'
+          ? 88 + ((num * 11) % 85)
+          : 68 + ((num * 9) % 82);
+      const price = Number((basePrice + 0.95).toFixed(2));
+
+      const angles = [
+        '1. Full Front Fit',
+        '2. Rear Pocket & Yoke Detail',
+        '3. Fabric Weave & Stitching Close-Up',
+        '4. Side Silhouette',
+        '5. Street-Style Outfit Look'
+      ];
+
+      const gallery = angles.map((angleTitle, idx) => {
+        const photoUrl = CURATED_DENIM_PHOTOS[(num + idx * 3) % CURATED_DENIM_PHOTOS.length];
+        return {
+          title: angleTitle,
+          src: photoUrl,
+          fallback: makeDenimFallbackSvg(modelId, angleTitle, num + idx)
+        };
+      });
+
+      return {
+        id: num,
+        modelId,
+        name,
+        category: catObj.id,
+        categoryShort: catObj.short,
+        cutName,
+        gender,
+        waist,
+        inseam,
+        wash,
+        stretch,
+        weightOz,
+        blend,
+        price,
+        gallery,
+        careInstructions: [
+          `Turn ${modelId} inside out before cold wash (30°C max) to preserve ${wash} character and stitching.`,
+          stretch.startsWith('Rigid') ? 'Hang dry away from direct heat; expect natural initial molding to your stride.' : 'Line dry or tumble low to retain elastane recovery.',
+          'Avoid chlorine bleach; spot-clean minor stains with a damp cloth.'
+        ]
+      };
+    }
+
+    // Fast indexed array covering all 10,000 models
+    const JEANS_INDEX = Array.from({ length: TOTAL_JEANS }, (_, idx) => {
+      const m = generateJeansModel(idx);
+      return {
+        idx,
+        id: m.id,
+        modelId: m.modelId,
+        name: m.name,
+        category: m.category,
+        gender: m.gender,
+        waist: m.waist,
+        inseam: m.inseam,
+        wash: m.wash,
+        stretch: m.stretch,
+        weightOz: m.weightOz,
+        price: m.price,
+        searchText: `${m.modelId} ${m.name} ${m.category} ${m.cutName} ${m.wash} ${m.gender} ${m.stretch}`.toLowerCase()
+      };
+    });
+
+    // =======================================================================
+    // 3. STATE, STORAGE & THEME ENGINE
+    // =======================================================================
+    const STORE_KEYS = {
+      theme: 'denimcore_10k_theme',
+      bag: 'denimcore_10k_bag',
+      orders: 'denimcore_10k_orders',
+      promo: 'denimcore_10k_promo',
+      pexelsKey: 'denimcore_10k_pexels_key'
+    };
+
+    const appState = {
+      theme: localStorage.getItem(STORE_KEYS.theme) || 'raw-indigo',
+      category: 'ALL',
+      gender: 'ALL',
+      waist: 'ALL',
+      inseam: 'ALL',
+      wash: 'ALL',
+      stretch: 'ALL',
+      search: '',
+      sort: 'id-asc',
+      page: 1,
+      bag: [],
+      orders: [],
+      promo: localStorage.getItem(STORE_KEYS.promo) || '',
+      pexelsKey: localStorage.getItem(STORE_KEYS.pexelsKey) || '',
+      activeModel: null,
+      activeAngleIdx: 0,
+      selectedWaist: 32,
+      selectedInseam: 32,
+      zoomed: false,
+      reelPlaying: true,
+      livePexelsPhotos: null,
+      livePexelsVideoUrl: null
+    };
+
+    try {
+      const b = JSON.parse(localStorage.getItem(STORE_KEYS.bag) || '[]');
+      if (Array.isArray(b)) appState.bag = b;
+    } catch (_) {}
+
+    try {
+      const o = JSON.parse(localStorage.getItem(STORE_KEYS.orders) || '[]');
+      if (Array.isArray(o)) appState.orders = o;
+    } catch (_) {}
+
+    function persistAppState() {
+      try {
+        localStorage.setItem(STORE_KEYS.theme, appState.theme);
+        localStorage.setItem(STORE_KEYS.bag, JSON.stringify(appState.bag));
+        localStorage.setItem(STORE_KEYS.orders, JSON.stringify(appState.orders));
+        localStorage.setItem(STORE_KEYS.promo, appState.promo);
+        localStorage.setItem(STORE_KEYS.pexelsKey, appState.pexelsKey);
+      } catch (_) {}
+    }
+
+    function setTheme(themeName) {
+      appState.theme = themeName;
+      document.documentElement.setAttribute('data-theme', themeName);
+      persistAppState();
+
+      document.querySelectorAll('[data-theme-select]').forEach((btn) => {
+        const isActive = btn.getAttribute('data-theme-select') === themeName;
+        btn.style.backgroundColor = isActive ? 'var(--accent)' : 'transparent';
+        btn.style.color = isActive ? 'var(--accent-contrast)' : 'var(--text-secondary)';
+        btn.style.fontWeight = isActive ? '800' : '600';
+      });
+    }
+
+    // =======================================================================
+    // 4. WEB AUDIO API AMBIENT LO-FI / RUNWAY BEAT SYNTHESIZER
+    // =======================================================================
+    const runwayBeatEngine = {
+      ctx: null,
+      master: null,
+      timerId: null,
+      step: 0,
+      unmuted: false,
+
+      toggle() {
+        if (this.unmuted) {
+          this.mute();
+        } else {
+          this.unmute();
+        }
+      },
+
+      unmute() {
+        try {
+          if (!this.ctx) {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            this.ctx = new AudioContextClass();
+            this.master = this.ctx.createGain();
+            this.master.gain.setValueAtTime(0.14, this.ctx.currentTime);
+            this.master.connect(this.ctx.destination);
+          }
+          if (this.ctx.state === 'suspended') {
+            this.ctx.resume();
+          }
+          this.unmuted = true;
+          this.refreshUi();
+          if (this.timerId) clearInterval(this.timerId);
+
+          // 92 BPM 16th-step runway lo-fi groove (~163ms per 16th note)
+          const kickSteps = [0, 6, 8, 14];
+          const snareSteps = [4, 12];
+          const bassNotes = [65.41, 65.41, 77.78, 87.31]; // C2, Eb2, F2 lo-fi progression
+
+          this.timerId = setInterval(() => {
+            if (!this.unmuted || !this.ctx) return;
+            const now = this.ctx.currentTime;
+            const s = this.step % 16;
+
+            // Kick drum
+            if (kickSteps.includes(s)) {
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = 'sine';
+              osc.frequency.setValueAtTime(125, now);
+              osc.frequency.exponentialRampToValueAtTime(42, now + 0.14);
+              g.gain.setValueAtTime(0.75, now);
+              g.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+              osc.connect(g);
+              g.connect(this.master);
+              osc.start(now);
+              osc.stop(now + 0.17);
+            }
+
+            // Soft lo-fi snare/rim
+            if (snareSteps.includes(s)) {
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(195, now);
+              osc.frequency.exponentialRampToValueAtTime(95, now + 0.09);
+              g.gain.setValueAtTime(0.32, now);
+              g.gain.exponentialRampToValueAtTime(0.001, now + 0.1);
+              osc.connect(g);
+              g.connect(this.master);
+              osc.start(now);
+              osc.stop(now + 0.11);
+            }
+
+            // Warm bassline pulse on beats
+            if (s % 4 === 0) {
+              const note = bassNotes[Math.floor(this.step / 16) % bassNotes.length];
+              const bOsc = this.ctx.createOscillator();
+              const bGain = this.ctx.createGain();
+              bOsc.type = 'triangle';
+              bOsc.frequency.setValueAtTime(note, now);
+              bGain.gain.setValueAtTime(0.28, now);
+              bGain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+              bOsc.connect(bGain);
+              bGain.connect(this.master);
+              bOsc.start(now);
+              bOsc.stop(now + 0.44);
+            }
+
+            this.step++;
+          }, 165);
+        } catch (_) {
+          this.unmuted = false;
+          this.refreshUi();
+        }
+      },
+
+      mute() {
+        this.unmuted = false;
+        if (this.timerId) {
+          clearInterval(this.timerId);
+          this.timerId = null;
+        }
+        this.refreshUi();
+      },
+
+      refreshUi() {
+        const label = document.getElementById('beat-toggle-label');
+        const bars = document.getElementById('beat-bars');
+        if (label) label.textContent = this.unmuted ? 'Runway Beat: Unmuted' : 'Runway Beat: Muted';
+        if (bars) {
+          if (this.unmuted) bars.classList.remove('beat-muted');
+          else bars.classList.add('beat-muted');
+        }
+      }
+    };
+
+    // =======================================================================
+    // 5. CATEGORIES, FILTERING & 50-PER-PAGE PAGINATION (200 PAGES)
+    // =======================================================================
+    function populateFilterSelects() {
+      const waistSel = document.getElementById('filter-waist');
+      WAIST_SIZES.forEach((w) => {
+        const opt = document.createElement('option');
+        opt.value = String(w);
+        opt.textContent = `${w}" Waist`;
+        waistSel.appendChild(opt);
+      });
+    }
+
+    function renderDenimCategories() {
+      const grid = document.getElementById('denim-category-grid');
+      const clearBtn = document.getElementById('clear-cat-filter-btn');
+      clearBtn.classList.toggle('hidden', appState.category === 'ALL');
+
+      grid.innerHTML = DENIM_CATEGORIES.map((cat) => {
+        const selected = appState.category === cat.id;
+        return `
+          <button type="button" data-denim-cat="${cat.id}" class="text-left p-3.5 rounded-2xl denim-card cursor-pointer flex flex-col justify-between gap-2" style="${selected ? 'border-color: var(--accent); background-color: var(--accent-soft);' : ''}">
+            <div>
+              <div class="font-mono-sku text-[10px] font-bold uppercase tracking-wider mb-1" style="color: var(--accent);">${cat.short}</div>
+              <div class="font-display-denim text-sm font-extrabold leading-snug">${cat.id}</div>
+            </div>
+            <p class="text-[11px] line-clamp-2" style="color: var(--text-secondary);">${cat.desc}</p>
+          </button>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-denim-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const picked = btn.getAttribute('data-denim-cat');
+          appState.category = appState.category === picked ? 'ALL' : picked;
+          appState.page = 1;
+          renderDenimCategories();
+          renderJeansCatalog();
+        });
+      });
+    }
+
+    function getFilteredJeans() {
+      const rawQuery = appState.search.trim().toLowerCase();
+      // Support typing either "DNM-00042" or "00042"
+      const normalizedQuery = /^\d{1,5}$/.test(rawQuery)
+        ? 'dnm-' + rawQuery.padStart(5, '0')
+        : rawQuery;
+
+      const list = JEANS_INDEX.filter((item) => {
+        if (appState.category !== 'ALL' && item.category !== appState.category) return false;
+        if (appState.gender !== 'ALL' && item.gender !== appState.gender) return false;
+        if (appState.waist !== 'ALL' && item.waist !== Number(appState.waist)) return false;
+        if (appState.inseam !== 'ALL' && item.inseam !== Number(appState.inseam)) return false;
+        if (appState.wash !== 'ALL' && item.wash !== appState.wash) return false;
+        if (appState.stretch !== 'ALL' && item.stretch !== appState.stretch) return false;
+        if (rawQuery) {
+          const matchesDirect = item.searchText.includes(rawQuery);
+          const matchesPaddedId = item.modelId.toLowerCase().includes(normalizedQuery);
+          if (!matchesDirect && !matchesPaddedId) return false;
+        }
+        return true;
+      });
+
+      if (appState.sort === 'price-asc') list.sort((a, b) => a.price - b.price || a.id - b.id);
+      else if (appState.sort === 'price-desc') list.sort((a, b) => b.price - a.price || a.id - b.id);
+      else if (appState.sort === 'weight-desc') list.sort((a, b) => b.weightOz - a.weightOz || a.id - b.id);
+      else list.sort((a, b) => a.id - b.id);
+
+      return list;
+    }
+
+    function renderPaginationMarkup(totalPages, currentPage) {
+      if (totalPages <= 1) return '';
+      const windowPages = new Set([
+        1, totalPages,
+        currentPage - 2, currentPage - 1, currentPage, currentPage + 1, currentPage + 2
+      ]);
+      const pages = Array.from(windowPages).filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+
+      let html = `
+        <button type="button" data-go-page="1" ${currentPage === 1 ? 'disabled' : ''} class="px-2 py-1.5 rounded-lg text-xs font-bold denim-elevated cursor-pointer disabled:opacity-35">First</button>
+        <button type="button" data-go-page="${Math.max(1, currentPage - 1)}" ${currentPage === 1 ? 'disabled' : ''} class="px-2 py-1.5 rounded-lg text-xs font-bold denim-elevated cursor-pointer disabled:opacity-35">Prev</button>
+      `;
+
+      let prev = 0;
+      for (const p of pages) {
+        if (prev && p - prev > 1) {
+          html += `<span class="px-1 text-xs" style="color: var(--text-muted);">…</span>`;
+        }
+        const active = p === currentPage;
+        html += `<button type="button" data-go-page="${p}" class="font-mono-sku min-w-[30px] px-2 py-1.5 rounded-lg text-xs font-bold cursor-pointer ${active ? 'denim-accent-btn' : 'denim-elevated'}">${p}</button>`;
+        prev = p;
+      }
+
+      html += `
+        <button type="button" data-go-page="${Math.min(totalPages, currentPage + 1)}" ${currentPage === totalPages ? 'disabled' : ''} class="px-2 py-1.5 rounded-lg text-xs font-bold denim-elevated cursor-pointer disabled:opacity-35">Next</button>
+        <button type="button" data-go-page="${totalPages}" ${currentPage === totalPages ? 'disabled' : ''} class="px-2 py-1.5 rounded-lg text-xs font-bold denim-elevated cursor-pointer disabled:opacity-35">Last</button>
+      `;
+      return html;
+    }
+
+    function renderJeansCatalog() {
+      const filtered = getFilteredJeans();
+      const totalMatching = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(totalMatching / PAGE_SIZE));
+      if (appState.page > totalPages) appState.page = totalPages;
+
+      const start = (appState.page - 1) * PAGE_SIZE;
+      const end = Math.min(totalMatching, start + PAGE_SIZE);
+      const slice = filtered.slice(start, end);
+
+      document.getElementById('catalog-total-span').textContent = totalMatching.toLocaleString();
+      document.getElementById('catalog-showing-span').textContent = totalMatching === 0 ? '0' : `${start + 1}–${end}`;
+
+      const jumpInput = document.getElementById('jump-page-input');
+      jumpInput.max = String(totalPages);
+      jumpInput.value = String(appState.page);
+      document.getElementById('jump-page-max').textContent = `/ ${totalPages}`;
+
+      const grid = document.getElementById('jeans-product-grid');
+      if (slice.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full denim-card rounded-2xl p-10 text-center space-y-3">
+            <div class="font-display-denim text-xl font-extrabold">No Jeans Match Current Filters</div>
+            <p class="text-xs" style="color: var(--text-secondary);">Adjust waist, inseam, wash, stretch, or search query.</p>
+            <button id="empty-catalog-reset" type="button" class="px-5 py-2.5 rounded-full text-xs font-bold denim-accent-btn cursor-pointer">Reset All Filters</button>
+          </div>
+        `;
+        document.getElementById('empty-catalog-reset')?.addEventListener('click', resetJeansFilters);
+      } else {
+        grid.innerHTML = slice.map((meta) => {
+          const item = generateJeansModel(meta.idx);
+          const cover = item.gallery[0];
+          return `
+            <article class="denim-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="aspect-[4/5] relative overflow-hidden cursor-pointer" style="background-color: var(--bg-elevated);" onclick="openJeansDetail(${item.id})">
+                  <img src="${cover.src}" data-fallback="${cover.fallback}" alt="${item.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 duration-500 jeans-card-img" />
+                  <span class="font-mono-sku absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[10px] font-bold denim-glass">${item.modelId}</span>
+                  <span class="font-mono-sku absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md text-[10px] font-bold" style="background-color: var(--accent-soft); color: var(--accent);">${item.weightOz}oz</span>
+                </div>
+                <div class="p-3.5 space-y-1.5">
+                  <div class="text-[10px] font-bold uppercase tracking-wider" style="color: var(--accent);">${item.categoryShort} • ${item.gender}</div>
+                  <h3 onclick="openJeansDetail(${item.id})" class="font-display-denim text-sm font-extrabold leading-snug cursor-pointer hover:underline line-clamp-1">${item.name}</h3>
+                  <div class="flex flex-wrap gap-1 pt-0.5">
+                    <span class="font-mono-sku text-[10px] px-2 py-0.5 rounded-md denim-elevated">W${item.waist}×L${item.inseam}</span>
+                    <span class="text-[10px] px-2 py-0.5 rounded-md denim-elevated">${item.wash}</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-3.5 pb-3.5 pt-2 flex items-center justify-between gap-2" style="border-top: 1px solid var(--border-color);">
+                <span class="font-mono-sku text-sm font-extrabold">$${item.price.toFixed(2)}</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="openJeansDetail(${item.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold denim-elevated cursor-pointer">View</button>
+                  <button type="button" onclick="addJeansToBag(${item.id})" class="px-2.5 py-1.5 rounded-lg text-[11px] font-extrabold denim-accent-btn cursor-pointer">+ Bag</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('.jeans-card-img').forEach((imgEl) => {
+          bindImgFallback(imgEl, imgEl.getAttribute('data-fallback'));
+        });
+      }
+
+      const pagHtml = renderPaginationMarkup(totalPages, appState.page);
+      document.getElementById('pagination-top-bar').innerHTML = pagHtml;
+      document.getElementById('pagination-bottom-bar').innerHTML = `
+        <div class="font-mono-sku text-xs font-semibold" style="color: var(--text-secondary);">Page <strong>${appState.page}</strong> of <strong>${totalPages}</strong></div>
+        <div class="flex items-center gap-1 flex-wrap">${pagHtml}</div>
+      `;
+
+      document.querySelectorAll('[data-go-page]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const p = Number(btn.getAttribute('data-go-page'));
+          if (p >= 1 && p <= totalPages && p !== appState.page) {
+            appState.page = p;
+            renderJeansCatalog();
+            document.getElementById('catalog-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    }
+
+    function resetJeansFilters() {
+      appState.category = 'ALL';
+      appState.gender = 'ALL';
+      appState.waist = 'ALL';
+      appState.inseam = 'ALL';
+      appState.wash = 'ALL';
+      appState.stretch = 'ALL';
+      appState.search = '';
+      appState.sort = 'id-asc';
+      appState.page = 1;
+
+      document.getElementById('jeans-search-input').value = '';
+      document.getElementById('clear-jeans-search').classList.add('hidden');
+      document.getElementById('filter-gender').value = 'ALL';
+      document.getElementById('filter-waist').value = 'ALL';
+      document.getElementById('filter-inseam').value = 'ALL';
+      document.getElementById('filter-wash').value = 'ALL';
+      document.getElementById('filter-stretch').value = 'ALL';
+      document.getElementById('jeans-sort-select').value = 'id-asc';
+
+      renderDenimCategories();
+      renderJeansCatalog();
+    }
+
+    // =======================================================================
+    // 6. PRODUCT DETAIL MODAL (5 ZOOM ANGLES, MOTION REEL + BEAT, PEXELS API)
+    // =======================================================================
+    async function fetchOptionalPexelsMedia(queryText) {
+      if (!appState.pexelsKey) return null;
+      try {
+        const headers = { Authorization: appState.pexelsKey };
+        const [photoRes, videoRes] = await Promise.all([
+          fetch(`https://api.pexels.com/v1/search?query=${encodeURIComponent(queryText)}&per_page=5`, { headers }),
+          fetch(`https://api.pexels.com/videos/search?query=${encodeURIComponent('denim jeans fashion')}&per_page=1`, { headers })
+        ]);
+        const photoJson = photoRes.ok ? await photoRes.json() : null;
+        const videoJson = videoRes.ok ? await videoRes.json() : null;
+        const photos = Array.isArray(photoJson?.photos)
+          ? photoJson.photos.map((ph) => ph.src?.large2x || ph.src?.large).filter(Boolean)
+          : [];
+        const mp4 = videoJson?.videos?.[0]?.video_files?.find((vf) => vf.file_type === 'video/mp4')?.link || null;
+        return { photos, mp4 };
+      } catch (_) {
+        return null;
+      }
+    }
+
+    async function openJeansDetail(jeansId) {
+      const idx = Math.max(0, Math.min(TOTAL_JEANS - 1, Number(jeansId) - 1));
+      const item = generateJeansModel(idx);
+      appState.activeModel = item;
+      appState.activeAngleIdx = 0;
+      appState.selectedWaist = item.waist;
+      appState.selectedInseam = item.inseam;
+      appState.zoomed = false;
+      appState.reelPlaying = true;
+      appState.livePexelsPhotos = null;
+      appState.livePexelsVideoUrl = null;
+
+      const modal = document.getElementById('jeans-detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      renderJeansDetailModal();
+
+      if (appState.pexelsKey) {
+        const fetched = await fetchOptionalPexelsMedia(`${item.wash} denim jeans street style`);
+        if (fetched && appState.activeModel?.id === item.id) {
+          if (fetched.photos.length) appState.livePexelsPhotos = fetched.photos;
+          if (fetched.mp4) appState.livePexelsVideoUrl = fetched.mp4;
+          renderJeansDetailModal();
+        }
+      }
+    }
+
+    function closeJeansDetail() {
+      const modal = document.getElementById('jeans-detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      appState.activeModel = null;
+    }
+
+    function renderJeansDetailModal() {
+      const m = appState.activeModel;
+      if (!m) return;
+
+      const activeGallery = m.gallery.map((g, i) => ({
+        ...g,
+        src: (appState.livePexelsPhotos && appState.livePexelsPhotos[i]) ? appState.livePexelsPhotos[i] : g.src
+      }));
+      const currentSlide = activeGallery[appState.activeAngleIdx] || activeGallery[0];
+      const body = document.getElementById('jeans-modal-body');
+
+      body.innerHTML = `
+        <!-- Left Column: 5 Angles with Zoom + Motion Reel & Runway Beat -->
+        <div class="lg:col-span-6 space-y-4">
+          <div id="denim-zoom-box" class="aspect-[4/5] rounded-2xl overflow-hidden relative cursor-zoom-in select-none" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color);">
+            <img id="denim-zoom-img" src="${currentSlide.src}" alt="${m.name} - ${currentSlide.title}" class="w-full h-full object-cover transition-transform duration-150" style="transform: scale(${appState.zoomed ? 2.15 : 1}); transform-origin: 50% 50%;" />
+            <span class="font-mono-sku absolute bottom-3 left-3 px-3 py-1 rounded-full text-xs font-bold denim-glass">
+              ${currentSlide.title} • ${appState.zoomed ? 'Click to Zoom Out' : 'Hover/Click to Zoom'}
+            </span>
+          </div>
+
+          <!-- 5 Distinct Angles Selector -->
+          <div class="grid grid-cols-5 gap-2">
+            ${activeGallery.map((ang, i) => {
+              const sel = i === appState.activeAngleIdx;
+              return `
+                <button type="button" data-angle-btn="${i}" class="aspect-square rounded-xl overflow-hidden cursor-pointer relative" style="border: 2px solid ${sel ? 'var(--accent)' : 'var(--border-color)'};">
+                  <img src="${ang.src}" alt="${ang.title}" class="w-full h-full object-cover detail-thumb-img" data-fallback="${ang.fallback}" />
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- Showcase Motion Reel + Web Audio Runway Beat Synthesizer -->
+          <div class="p-4 rounded-2xl denim-elevated space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div class="flex items-center gap-2">
+                <button id="reel-play-pause-btn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold denim-card cursor-pointer">
+                  ${appState.reelPlaying ? 'Pause Reel' : 'Play Reel'}
+                </button>
+                <span class="text-xs font-bold">Fit &amp; Weave Reel</span>
+              </div>
+
+              <button id="beat-toggle-btn" type="button" class="px-3 py-1.5 rounded-full text-xs font-bold denim-card flex items-center gap-2 cursor-pointer">
+                <span id="beat-bars" class="flex items-end gap-0.5 h-4 ${runwayBeatEngine.unmuted ? '' : 'beat-muted'}">
+                  <span class="beat-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="beat-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="beat-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                  <span class="beat-bar w-1 rounded-full" style="background-color: var(--accent);"></span>
+                </span>
+                <span id="beat-toggle-label">${runwayBeatEngine.unmuted ? 'Runway Beat: Unmuted' : 'Runway Beat: Muted'}</span>
+              </button>
+            </div>
+
+            <div class="h-28 rounded-xl overflow-hidden relative" style="border: 1px solid var(--border-color);">
+              ${appState.livePexelsVideoUrl
+                ? `<video src="${appState.livePexelsVideoUrl}" autoplay loop muted playsinline class="w-full h-full object-cover"></video>`
+                : `<img src="${activeGallery[4].src}" alt="Runway motion showcase" class="w-full h-full object-cover ${appState.reelPlaying ? 'reel-motion-active' : ''}" />`
+              }
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent flex items-end p-3">
+                <span class="font-mono-sku text-[11px] text-white font-semibold">${m.modelId} • ${m.cutName} • ${m.wash}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Specs, Waist/Inseam Picker, Care & Bag CTA -->
+        <div class="lg:col-span-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-mono-sku px-2.5 py-1 rounded-full text-xs font-bold" style="background-color: var(--accent-soft); color: var(--accent);">${m.modelId}</span>
+              <span class="text-xs font-bold" style="color: var(--text-secondary);">${m.category}</span>
+              <span class="font-mono-sku text-xs font-bold ml-auto">${m.gender}</span>
+            </div>
+
+            <h2 class="font-display-denim text-2xl sm:text-3xl font-extrabold leading-tight">${m.name}</h2>
+            <div class="font-mono-sku text-2xl font-extrabold" style="color: var(--accent);">$${m.price.toFixed(2)}</div>
+
+            <!-- Fabric Specs Grid -->
+            <div class="grid grid-cols-3 gap-2.5 text-xs">
+              <div class="p-3 rounded-xl denim-elevated">
+                <div style="color: var(--text-muted);">Fabric Weight</div>
+                <div class="font-mono-sku font-bold mt-0.5">${m.weightOz} oz Denim</div>
+              </div>
+              <div class="p-3 rounded-xl denim-elevated">
+                <div style="color: var(--text-muted);">Wash</div>
+                <div class="font-bold mt-0.5 truncate">${m.wash}</div>
+              </div>
+              <div class="p-3 rounded-xl denim-elevated">
+                <div style="color: var(--text-muted);">Stretch</div>
+                <div class="font-bold mt-0.5 truncate">${m.stretch}</div>
+              </div>
+            </div>
+
+            <div class="p-3 rounded-xl denim-elevated text-xs">
+              <span style="color: var(--text-muted);">Composition:</span>
+              <strong class="font-mono-sku ml-1">${m.blend}</strong>
+            </div>
+
+            <!-- Interactive Waist (28-42) & Inseam (30-34) Selector -->
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Waist Size (28–42)</label>
+                <select id="detail-waist-select" class="w-full px-3 py-2.5 rounded-xl text-sm font-mono-sku font-bold outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+                  ${WAIST_SIZES.map((w) => `<option value="${w}" ${w === appState.selectedWaist ? 'selected' : ''}>Waist ${w}"</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider mb-1.5" style="color: var(--text-muted);">Inseam Length (30–34)</label>
+                <select id="detail-inseam-select" class="w-full px-3 py-2.5 rounded-xl text-sm font-mono-sku font-bold outline-none cursor-pointer" style="background-color: var(--bg-elevated); border: 1px solid var(--border-color); color: var(--text-primary);">
+                  ${INSEAM_SIZES.map((l) => `<option value="${l}" ${l === appState.selectedInseam ? 'selected' : ''}>Inseam ${l}"</option>`).join('')}
+                </select>
+              </div>
+            </div>
+
+            <!-- Care Instructions -->
+            <div class="p-3.5 rounded-2xl denim-elevated space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">Denim Care Instructions</div>
+              <ul class="space-y-1 text-xs list-disc list-inside" style="color: var(--text-secondary);">
+                ${m.careInstructions.map((line) => `<li>${line}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+
+          <div class="pt-3 flex flex-col sm:flex-row gap-3" style="border-top: 1px solid var(--border-color);">
+            <button id="detail-add-bag-btn" type="button" class="flex-1 py-3.5 px-6 rounded-xl text-sm font-extrabold denim-accent-btn cursor-pointer shadow-md">
+              Add (W${appState.selectedWaist}×L${appState.selectedInseam}) — $${m.price.toFixed(2)}
+            </button>
+            <button id="detail-instant-pay-btn" type="button" class="py-3.5 px-5 rounded-xl text-sm font-bold denim-elevated cursor-pointer">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      `;
+
+      const zoomImg = document.getElementById('denim-zoom-img');
+      bindImgFallback(zoomImg, currentSlide.fallback);
+      body.querySelectorAll('.detail-thumb-img').forEach((imgEl) => {
+        bindImgFallback(imgEl, imgEl.getAttribute('data-fallback'));
+      });
+
+      const zoomBox = document.getElementById('denim-zoom-box');
+      zoomBox.addEventListener('click', () => {
+        appState.zoomed = !appState.zoomed;
+        renderJeansDetailModal();
+      });
+      zoomBox.addEventListener('mousemove', (e) => {
+        if (!appState.zoomed) return;
+        const rect = zoomBox.getBoundingClientRect();
+        const px = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
+        const py = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+        zoomImg.style.transformOrigin = `${px}% ${py}%`;
+      });
+
+      body.querySelectorAll('[data-angle-btn]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          appState.activeAngleIdx = Number(btn.getAttribute('data-angle-btn'));
+          appState.zoomed = false;
+          renderJeansDetailModal();
+        });
+      });
+
+      document.getElementById('reel-play-pause-btn')?.addEventListener('click', () => {
+        appState.reelPlaying = !appState.reelPlaying;
+        renderJeansDetailModal();
+      });
+
+      document.getElementById('beat-toggle-btn')?.addEventListener('click', () => {
+        runwayBeatEngine.toggle();
+      });
+
+      document.getElementById('detail-waist-select')?.addEventListener('change', (e) => {
+        appState.selectedWaist = Number(e.target.value);
+        document.getElementById('detail-add-bag-btn').textContent = `Add (W${appState.selectedWaist}×L${appState.selectedInseam}) — $${m.price.toFixed(2)}`;
+      });
+
+      document.getElementById('detail-inseam-select')?.addEventListener('change', (e) => {
+        appState.selectedInseam = Number(e.target.value);
+        document.getElementById('detail-add-bag-btn').textContent = `Add (W${appState.selectedWaist}×L${appState.selectedInseam}) — $${m.price.toFixed(2)}`;
+      });
+
+      document.getElementById('detail-add-bag-btn')?.addEventListener('click', () => {
+        addJeansToBag(m.id, appState.selectedWaist, appState.selectedInseam);
+        closeJeansDetail();
+        openBagDrawer();
+      });
+
+      document.getElementById('detail-instant-pay-btn')?.addEventListener('click', () => {
+        addJeansToBag(m.id, appState.selectedWaist, appState.selectedInseam);
+        closeJeansDetail();
+        openCardCheckoutModal();
+      });
+    }
+
+    // =======================================================================
+    // 7. SHOPPING BAG, PROMOS, CARD CHECKOUT & DIGITAL RECEIPT
+    // =======================================================================
+    function addJeansToBag(jeansId, waistOverride, inseamOverride) {
+      const idx = Math.max(0, Math.min(TOTAL_JEANS - 1, Number(jeansId) - 1));
+      const item = generateJeansModel(idx);
+      const w = waistOverride || item.waist;
+      const l = inseamOverride || item.inseam;
+      const lineKey = `${item.modelId}-W${w}-L${l}`;
+
+      const existing = appState.bag.find((b) => b.lineKey === lineKey);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        appState.bag.push({
+          lineKey,
+          id: item.id,
+          modelId: item.modelId,
+          name: item.name,
+          waist: w,
+          inseam: l,
+          price: item.price,
+          image: item.gallery[0].src,
+          fallback: item.gallery[0].fallback,
+          qty: 1
+        });
+      }
+      persistAppState();
+      renderBagUi();
+    }
+
+    function changeBagItemQty(lineKey, delta) {
+      const entry = appState.bag.find((b) => b.lineKey === lineKey);
+      if (!entry) return;
+      entry.qty += delta;
+      if (entry.qty <= 0) {
+        appState.bag = appState.bag.filter((b) => b.lineKey !== lineKey);
+      }
+      persistAppState();
+      renderBagUi();
+    }
+
+    function calculateBagTotals() {
+      const subtotal = appState.bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const code = (appState.promo || '').trim().toUpperCase();
+      let rate = 0;
+      if (code === 'SELVEDGE15') rate = 0.15;
+      else if (code === 'DENIM10') rate = 0.10;
+
+      const discount = subtotal * rate;
+      const net = Math.max(0, subtotal - discount);
+      const shipping = net === 0 || net >= 150 ? 0 : 12.00;
+      const total = net + shipping;
+
+      return { subtotal, discount, shipping, total, code, valid: rate > 0 };
+    }
+
+    function renderBagUi() {
+      const count = appState.bag.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('bag-count-badge').textContent = count;
+      document.getElementById('order-count-label').textContent = appState.orders.length;
+
+      const list = document.getElementById('bag-items-list');
+      if (appState.bag.length === 0) {
+        list.innerHTML = `
+          <div class="text-center py-12 space-y-2">
+            <div class="font-display-denim text-xl font-extrabold">Your Bag is Empty</div>
+            <p class="text-xs" style="color: var(--text-secondary);">Select any pair from DNM-00001 to DNM-10000.</p>
+          </div>
+        `;
+      } else {
+        list.innerHTML = appState.bag.map((item) => `
+          <div class="p-3 rounded-2xl denim-card flex items-center gap-3">
+            <img src="${item.image}" data-fallback="${item.fallback}" alt="${item.name}" class="w-14 h-16 rounded-xl object-cover shrink-0 bag-thumb" />
+            <div class="flex-1 min-w-0">
+              <div class="font-mono-sku text-[10px] font-bold" style="color: var(--accent);">${item.modelId} • W${item.waist}×L${item.inseam}</div>
+              <div class="font-display-denim text-sm font-extrabold truncate">${item.name}</div>
+              <div class="font-mono-sku text-xs font-bold" style="color: var(--text-secondary);">$${(item.price * item.qty).toFixed(2)}</div>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="changeBagItemQty('${item.lineKey}', -1)" class="w-7 h-7 rounded-lg denim-elevated font-bold text-xs cursor-pointer">−</button>
+              <span class="font-mono-sku text-xs font-bold w-5 text-center">${item.qty}</span>
+              <button type="button" onclick="changeBagItemQty('${item.lineKey}', 1)" class="w-7 h-7 rounded-lg denim-elevated font-bold text-xs cursor-pointer">+</button>
+            </div>
+          </div>
+        `).join('');
+
+        list.querySelectorAll('.bag-thumb').forEach((img) => {
+          bindImgFallback(img, img.getAttribute('data-fallback'));
+        });
+      }
+
+      const totals = calculateBagTotals();
+      document.getElementById('bag-subtotal-val').textContent = `$${totals.subtotal.toFixed(2)}`;
+      document.getElementById('bag-discount-val').textContent = `-$${totals.discount.toFixed(2)}`;
+      document.getElementById('bag-shipping-val').textContent = totals.shipping === 0 ? 'FREE' : `$${totals.shipping.toFixed(2)}`;
+      document.getElementById('bag-total-val').textContent = `$${totals.total.toFixed(2)}`;
+      document.getElementById('pay-total-due').textContent = `$${totals.total.toFixed(2)}`;
+
+      const promoInput = document.getElementById('bag-promo-input');
+      const promoFeedback = document.getElementById('bag-promo-feedback');
+      if (appState.promo) {
+        promoInput.value = appState.promo;
+        promoFeedback.textContent = totals.valid
+          ? `Applied ${totals.code} discount!`
+          : `Unknown code "${appState.promo}" (try SELVEDGE15 or DENIM10).`;
+      } else {
+        promoFeedback.textContent = '';
+      }
+
+      document.getElementById('bag-checkout-btn').disabled = appState.bag.length === 0;
+    }
+
+    function openBagDrawer() {
+      const backdrop = document.getElementById('bag-backdrop');
+      const drawer = document.getElementById('bag-drawer');
+      backdrop.classList.remove('hidden');
+      requestAnimationFrame(() => drawer.classList.remove('translate-x-full'));
+    }
+
+    function closeBagDrawer() {
+      const backdrop = document.getElementById('bag-backdrop');
+      const drawer = document.getElementById('bag-drawer');
+      drawer.classList.add('translate-x-full');
+      setTimeout(() => backdrop.classList.add('hidden'), 260);
+    }
+
+    function identifyCardNetwork(digits) {
+      if (/^4/.test(digits)) return 'VISA';
+      if (/^5[1-5]/.test(digits) || /^2[2-7]/.test(digits)) return 'MASTERCARD';
+      if (/^3[47]/.test(digits)) return 'AMEX';
+      return 'CARD';
+    }
+
+    function openCardCheckoutModal() {
+      if (appState.bag.length === 0) return;
+      closeBagDrawer();
+      const totals = calculateBagTotals();
+      document.getElementById('pay-total-due').textContent = `$${totals.total.toFixed(2)}`;
+      document.getElementById('pay-error-box').classList.add('hidden');
+      const modal = document.getElementById('card-checkout-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCardCheckoutModal() {
+      const modal = document.getElementById('card-checkout-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openReceiptsModal(latestFirst = false) {
+      const modal = document.getElementById('receipts-modal');
+      const zone = document.getElementById('receipt-print-zone');
+
+      if (appState.orders.length === 0) {
+        zone.innerHTML = `
+          <div class="text-center py-10 space-y-2">
+            <div class="font-display-denim text-xl font-extrabold">No Digital Receipts Yet</div>
+            <p class="text-xs" style="color: var(--text-secondary);">Complete a simulated card checkout to generate a printable receipt.</p>
+          </div>
+        `;
+      } else {
+        zone.innerHTML = appState.orders.map((ord, index) => `
+          <div class="p-4 sm:p-5 rounded-2xl denim-elevated space-y-3" style="${latestFirst && index === 0 ? 'border: 2px solid var(--accent);' : ''}">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2" style="border-bottom: 1px solid var(--border-color);">
+              <div>
+                <div class="font-mono-sku text-xs font-extrabold" style="color: var(--accent);">RECEIPT • ${ord.receiptId}</div>
+                <div class="text-xs" style="color: var(--text-secondary);">${ord.createdAt} • ${ord.network} •••• ${ord.last4}</div>
+              </div>
+              <div class="font-mono-sku text-lg font-extrabold">$${ord.total.toFixed(2)}</div>
+            </div>
+            <div class="text-xs space-y-1" style="color: var(--text-secondary);">
+              <div><strong>Buyer:</strong> ${ord.buyerName} (${ord.buyerEmail})</div>
+              <div><strong>Address:</strong> ${ord.shippingAddress}</div>
+            </div>
+            <div class="space-y-1 pt-1">
+              ${ord.items.map((it) => `
+                <div class="flex justify-between font-mono-sku text-xs">
+                  <span>${it.modelId} (W${it.waist}×L${it.inseam}) × ${it.qty}</span>
+                  <span>$${(it.price * it.qty).toFixed(2)}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeReceiptsModal() {
+      const modal = document.getElementById('receipts-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =======================================================================
+    // 8. REPO & SEED BLUEPRINT CONTENT (NEXT.JS + PRISMA + 10K SEED + GIT)
+    // =======================================================================
+    const BLUEPRINT_SNIPPETS = {
+      env: `# .env.example — DENIMCORE 10K (DNM-10000)
+DATABASE_URL="postgresql://postgres:password@localhost:5432/denimcore_10k"
+PEXELS_API_KEY="your_pexels_api_key_here"
+STRIPE_SECRET_KEY="sk_test_your_stripe_secret_key"
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY="pk_test_your_stripe_publishable_key"`,
+
+      prisma: `// prisma/schema.prisma
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model JeansModel {
+  id         Int      @id
+  modelId    String   @unique // DNM-00001 .. DNM-10000
+  name       String
+  category   String
+  gender     String
+  waist      Int
+  inseam     Int
+  wash       String
+  stretch    String
+  weightOz   Int
+  price      Float
+  createdAt  DateTime @default(now())
+
+  @@index([category, wash, gender])
+  @@index([waist, inseam])
+}`,
+
+      seed: `// prisma/seed.ts — Run via: npm run seed
+import { PrismaClient } from '@prisma/client';
+const prisma = new PrismaClient();
+
+async function main() {
+  const categories = [
+    'Slim & Skinny Fit',
+    'Relaxed, Loose & Baggy',
+    'Straight & Bootcut',
+    'Cargo & Utility Jeans',
+    'Ripped, Distressed & Acid-Wash',
+    'Selvedge & Raw Denim',
+  ];
+  const washes = ['Raw Indigo', 'Vintage Stone', 'Pitch Obsidian', 'Acid Wash', 'Sandstone Ecru', 'Midnight Rinse'];
+  const stretches = ['Rigid (0% Stretch)', 'Comfort Stretch (1–2%)', 'High Recovery (3–4%)'];
+  const genders = ['Men', 'Women', 'Unisex'];
+
+  const batch = Array.from({ length: 10000 }, (_, i) => {
+    const id = i + 1;
+    const modelId = 'DNM-' + String(id).padStart(5, '0');
+    const category = categories[i % categories.length];
+    return {
+      id,
+      modelId,
+      name: \`Denimcore \${category.split(' ')[0]} Edition #\${id}\`,
+      category,
+      gender: genders[(id * 3) % genders.length],
+      waist: 28 + ((id * 7) % 15),
+      inseam: 30 + ((id * 5) % 5),
+      wash: washes[(id * 4) % washes.length],
+      stretch: stretches[id % stretches.length],
+      weightOz: category === 'Selvedge & Raw Denim' ? 14 + (id % 5) : 11 + (id % 4),
+      price: Number((74.95 + ((id * 11) % 150)).toFixed(2)),
+    };
+  });
+
+  await prisma.jeansModel.createMany({ data: batch, skipDuplicates: true });
+  console.log('Seeded 10,000 DENIMCORE (DNM-10000) jeans models.');
+}
+
+main().finally(() => prisma.$disconnect());`,
+
+      git: `# Initialize repository, commit DENIMCORE 10K, and push to GitHub
+git init
+git add .
+git commit -m "feat: add DENIMCORE 10K (DNM-10000) jeans catalog, themes, and checkout"
+git branch -M main
+git remote add origin https://github.com/<your-username>/denimcore-10k.git
+git push -u origin main`
+    };
+
+    let activeBlueprintTab = 'env';
+    function renderBlueprintModal() {
+      document.getElementById('blueprint-code-pre').textContent = BLUEPRINT_SNIPPETS[activeBlueprintTab] || '';
+      document.querySelectorAll('[data-bp-tab]').forEach((btn) => {
+        const isSel = btn.getAttribute('data-bp-tab') === activeBlueprintTab;
+        btn.classList.toggle('denim-accent-btn', isSel);
+      });
+    }
+
+    // =======================================================================
+    // 9. EVENT WIRING & STARTUP
+    // =======================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      populateFilterSelects();
+      setTheme(appState.theme);
+      renderDenimCategories();
+      renderJeansCatalog();
+      renderBagUi();
+
+      bindImgFallback(document.getElementById('hero-denim-1'), makeDenimFallbackSvg('DNM-00001', 'Front Fit', 0));
+      bindImgFallback(document.getElementById('hero-denim-2'), makeDenimFallbackSvg('DNM-04200', 'Street Look', 2));
+
+      const pexelsDot = document.getElementById('pexels-key-dot');
+      if (pexelsDot) pexelsDot.className = appState.pexelsKey ? 'w-2 h-2 rounded-full bg-emerald-400' : 'w-2 h-2 rounded-full bg-amber-400';
+
+      // Theme buttons
+      document.querySelectorAll('[data-theme-select]').forEach((btn) => {
+        btn.addEventListener('click', () => setTheme(btn.getAttribute('data-theme-select')));
+      });
+
+      // Featured studio button
+      document.getElementById('inspect-featured-btn').addEventListener('click', () => openJeansDetail(1));
+      document.getElementById('clear-cat-filter-btn').addEventListener('click', () => {
+        appState.category = 'ALL';
+        appState.page = 1;
+        renderDenimCategories();
+        renderJeansCatalog();
+      });
+
+      // Search & clear
+      const searchInput = document.getElementById('jeans-search-input');
+      const clearSearchBtn = document.getElementById('clear-jeans-search');
+      searchInput.addEventListener('input', () => {
+        appState.search = searchInput.value;
+        appState.page = 1;
+        clearSearchBtn.classList.toggle('hidden', !appState.search.trim());
+        renderJeansCatalog();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        appState.search = '';
+        appState.page = 1;
+        clearSearchBtn.classList.add('hidden');
+        renderJeansCatalog();
+      });
+
+      // Filters, Sort, Jump Page, Reset
+      document.getElementById('filter-gender').addEventListener('change', (e) => { appState.gender = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('filter-waist').addEventListener('change', (e) => { appState.waist = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('filter-inseam').addEventListener('change', (e) => { appState.inseam = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('filter-wash').addEventListener('change', (e) => { appState.wash = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('filter-stretch').addEventListener('change', (e) => { appState.stretch = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('jeans-sort-select').addEventListener('change', (e) => { appState.sort = e.target.value; appState.page = 1; renderJeansCatalog(); });
+      document.getElementById('reset-jeans-filters-btn').addEventListener('click', resetJeansFilters);
+
+      document.getElementById('jump-page-go-btn').addEventListener('click', () => {
+        const maxP = Number(document.getElementById('jump-page-input').max) || 200;
+        const target = Math.max(1, Math.min(maxP, Number(document.getElementById('jump-page-input').value) || 1));
+        appState.page = target;
+        renderJeansCatalog();
+        document.getElementById('catalog-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      // Product detail modal close
+      document.getElementById('close-jeans-modal-btn').addEventListener('click', closeJeansDetail);
+      document.getElementById('jeans-detail-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'jeans-detail-modal') closeJeansDetail();
+      });
+
+      // Bag drawer
+      document.getElementById('open-bag-btn').addEventListener('click', openBagDrawer);
+      document.getElementById('close-bag-btn').addEventListener('click', closeBagDrawer);
+      document.getElementById('bag-backdrop').addEventListener('click', (e) => {
+        if (e.target.id === 'bag-backdrop') closeBagDrawer();
+      });
+      document.getElementById('bag-apply-promo-btn').addEventListener('click', () => {
+        appState.promo = document.getElementById('bag-promo-input').value.trim().toUpperCase();
+        persistAppState();
+        renderBagUi();
+      });
+
+      // Card checkout modal
+      const cardNumEl = document.getElementById('pay-card-num');
+      const expEl = document.getElementById('pay-exp');
+      const cvcEl = document.getElementById('pay-cvc');
+      const brandEl = document.getElementById('pay-card-brand');
+
+      document.getElementById('bag-checkout-btn').addEventListener('click', openCardCheckoutModal);
+      document.getElementById('close-card-checkout-btn').addEventListener('click', closeCardCheckoutModal);
+      document.getElementById('card-checkout-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'card-checkout-modal') closeCardCheckoutModal();
+      });
+
+      cardNumEl.addEventListener('input', () => {
+        const digits = cardNumEl.value.replace(/\D/g, '').slice(0, 16);
+        cardNumEl.value = digits.match(/.{1,4}/g)?.join(' ') || '';
+        brandEl.textContent = identifyCardNetwork(digits);
+      });
+
+      expEl.addEventListener('input', () => {
+        const digits = expEl.value.replace(/\D/g, '').slice(0, 4);
+        expEl.value = digits.length > 2 ? `${digits.slice(0, 2)}/${digits.slice(2)}` : digits;
+      });
+
+      document.querySelectorAll('[data-preset-card]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const preset = btn.getAttribute('data-preset-card');
+          if (preset === 'visa') {
+            cardNumEl.value = '4242 4242 4242 4242';
+            expEl.value = '12/29';
+            cvcEl.value = '424';
+            brandEl.textContent = 'VISA';
+          } else if (preset === 'mc') {
+            cardNumEl.value = '5555 4444 3333 5555';
+            expEl.value = '10/28';
+            cvcEl.value = '555';
+            brandEl.textContent = 'MASTERCARD';
+          } else {
+            cardNumEl.value = '3782 8224 6310 0005';
+            expEl.value = '09/29';
+            cvcEl.value = '8421';
+            brandEl.textContent = 'AMEX';
+          }
+        });
+      });
+
+      document.getElementById('card-payment-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const errBox = document.getElementById('pay-error-box');
+        const digits = cardNumEl.value.replace(/\D/g, '');
+        if (digits.length < 13) {
+          errBox.textContent = 'Enter a valid test card number or click one of the preset cards above.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        errBox.classList.add('hidden');
+
+        const totals = calculateBagTotals();
+        const receipt = {
+          receiptId: 'DNM-RCP-' + Math.floor(100000 + Math.random() * 900000),
+          createdAt: new Date().toLocaleString(),
+          buyerName: document.getElementById('pay-name').value.trim(),
+          buyerEmail: document.getElementById('pay-email').value.trim(),
+          shippingAddress: document.getElementById('pay-address').value.trim(),
+          network: identifyCardNetwork(digits),
+          last4: digits.slice(-4),
+          items: appState.bag.map((x) => ({ ...x })),
+          subtotal: totals.subtotal,
+          discount: totals.discount,
+          shipping: totals.shipping,
+          total: totals.total
+        };
+
+        appState.orders.unshift(receipt);
+        appState.bag = [];
+        persistAppState();
+        renderBagUi();
+        closeCardCheckoutModal();
+        openReceiptsModal(true);
+      });
+
+      // Receipts modal
+      document.getElementById('open-orders-btn').addEventListener('click', () => openReceiptsModal(false));
+      document.getElementById('close-receipts-modal').addEventListener('click', closeReceiptsModal);
+      document.getElementById('close-receipts-done-btn').addEventListener('click', closeReceiptsModal);
+      document.getElementById('receipts-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'receipts-modal') closeReceiptsModal();
+      });
+      document.getElementById('print-receipts-btn').addEventListener('click', () => window.print());
+
+      // Pexels modal
+      const pexelsModal = document.getElementById('pexels-modal');
+      const pexelsInput = document.getElementById('pexels-key-input');
+      document.getElementById('open-pexels-settings-btn').addEventListener('click', () => {
+        pexelsInput.value = appState.pexelsKey;
+        pexelsModal.classList.remove('hidden');
+        pexelsModal.classList.add('flex');
+      });
+      document.getElementById('close-pexels-modal').addEventListener('click', () => {
+        pexelsModal.classList.add('hidden');
+        pexelsModal.classList.remove('flex');
+      });
+      document.getElementById('save-pexels-key-btn').addEventListener('click', () => {
+        appState.pexelsKey = pexelsInput.value.trim();
+        persistAppState();
+        pexelsDot.className = appState.pexelsKey ? 'w-2 h-2 rounded-full bg-emerald-400' : 'w-2 h-2 rounded-full bg-amber-400';
+        pexelsModal.classList.add('hidden');
+        pexelsModal.classList.remove('flex');
+      });
+      document.getElementById('clear-pexels-key-btn').addEventListener('click', () => {
+        appState.pexelsKey = '';
+        pexelsInput.value = '';
+        persistAppState();
+        pexelsDot.className = 'w-2 h-2 rounded-full bg-amber-400';
+      });
+
+      // Repo & Seed Blueprint modal
+      const bpModal = document.getElementById('repo-blueprint-modal');
+      document.getElementById('open-repo-blueprint-btn').addEventListener('click', () => {
+        renderBlueprintModal();
+        bpModal.classList.remove('hidden');
+        bpModal.classList.add('flex');
+      });
+      document.getElementById('close-repo-blueprint-btn').addEventListener('click', () => {
+        bpModal.classList.add('hidden');
+        bpModal.classList.remove('flex');
+      });
+      bpModal.addEventListener('click', (e) => {
+        if (e.target.id === 'repo-blueprint-modal') {
+          bpModal.classList.add('hidden');
+          bpModal.classList.remove('flex');
+        }
+      });
+      document.querySelectorAll('[data-bp-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeBlueprintTab = btn.getAttribute('data-bp-tab');
+          renderBlueprintModal();
+        });
+      });
+      document.getElementById('copy-blueprint-btn').addEventListener('click', () => {
+        const text = BLUEPRINT_SNIPPETS[activeBlueprintTab] || '';
+        const helper = document.createElement('textarea');
+        helper.value = text;
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand('copy');
+        document.body.removeChild(helper);
+        const btn = document.getElementById('copy-blueprint-btn');
+        const old = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = old; }, 1200);
+      });
+    });
+  </script>
+</body>
+</html>
